@@ -43,23 +43,18 @@ def readFile(filename):
     except FileNotFoundError:
         print("-----------File Does not Exists-------------")
 
+def editFile(filename):
+
+    file = open(filename, 'a')
+    content = input("enter teh content : ")
+    file.write(content + "\n")
+
+    print("---------file successfully updated---------")
+
 
 createFile('hello.txt')
 writeFile('hello.txt')
 viewFiles()
 
-run = True
 
-while run:
 
-    print("Choose The Operation")
-    print("1. View Files")
-    print("2. Create File")
-    print("3. Write File")
-    print("4. Read File")
-    print("5. Delete File")
-    print("6. Exit")
-
-    option = int(input("enter here: "))
-
-    
