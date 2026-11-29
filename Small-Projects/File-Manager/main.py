@@ -10,12 +10,18 @@ def viewFiles():
     for file in files:
         print(file)
 
-def createFile(filename):
+def createFile():
+
+    filename = input("enter the filename : ")
+
+    
     file = open(filename, 'x')
     file.close()
 
 
-def readFile(filename):
+def readFile():
+
+    filename = input("Enter the file you wanna read ")
 
     try:
         file = open(filename, 'r')
@@ -25,7 +31,9 @@ def readFile(filename):
     except:
         print("File not found")
 
-def writeFile(filename):
+def writeFile():
+
+    filename = input("Enter the filename")
 
     try:
         file = open(filename, 'w')
@@ -37,7 +45,9 @@ def writeFile(filename):
         print("File not found")
     
 
-def modifyFile(filename):
+def modifyFile():
+
+    filename = input("enter the filename")
 
 
     try:
@@ -51,7 +61,9 @@ def modifyFile(filename):
 
     
 
-def deleteFile(filename):
+def deleteFile():
+
+    filename = input("Enter the filename: ")
     try:
         os.remove(filename)
 
@@ -72,4 +84,24 @@ while running:
 
     choice = input("Enter your choice: ")
 
-    
+    if choice ==1:
+        viewFiles()
+
+    elif choice ==2:
+        createFile()
+
+    elif choice == 3:
+        readFile()
+
+    elif choice ==4:
+        modifyFile()
+
+    elif choice ==5:
+        deleteFile()
+
+    elif choice ==6:
+        running = False
+
+    else:
+        print("invalid input")
+
