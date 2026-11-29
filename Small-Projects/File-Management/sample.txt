@@ -1,0 +1,1 @@
+this app will only work with txt files.
