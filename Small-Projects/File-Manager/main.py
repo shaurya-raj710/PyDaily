@@ -82,12 +82,13 @@ while running:
     print("5. Delete File")
     print("6. Exit")
 
-    choice = input("Enter your choice: ")
+    choice = int(input("Enter your choice: "))
 
     if choice ==1:
         viewFiles()
 
-    elif choice ==2:
+    elif choice == 2:
+        
         createFile()
 
     elif choice == 3:
@@ -100,8 +101,7 @@ while running:
         deleteFile()
 
     elif choice ==6:
-        running = False
-
+        break
     else:
         print("invalid input")
 
