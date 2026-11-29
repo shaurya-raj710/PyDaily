@@ -54,6 +54,7 @@ def modifyFile():
 
         file = open(filename, 'a')
         content = input("enter here: ")
+        file.write(content + "\n")
         file.close()
 
     except:
@@ -80,7 +81,8 @@ while running:
     print("3. Read File")
     print("4. Modify File")
     print("5. Delete File")
-    print("6. Exit")
+    print("6. Write File")
+    print("7. Exit")
 
     choice = int(input("Enter your choice: "))
 
@@ -101,7 +103,9 @@ while running:
         deleteFile()
 
     elif choice ==6:
-        break
+        writeFile()
+    elif choice ==7:
+        running = False
     else:
         print("invalid input")
 
