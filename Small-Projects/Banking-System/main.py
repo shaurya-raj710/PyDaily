@@ -6,10 +6,28 @@ def balancee():
 
 def deposit():
 
-    pass
+    depo = int(input("Enter the amount you want to add: "))
+
+    if depo<0:
+        print("invalid input")
+        return 0
+    else:
+        print("Successful!")
+        return depo
+
+    
 
 def withdraw() :
-    pass
+
+    withd = int(input("Enter the amount you want to withdraw:"))
+
+    if withd>balance:
+        print("insufficient money")
+
+    elif withd<=balance:
+        return withd
+
+        
 
 balance =0
 running = True
@@ -27,10 +45,10 @@ while running:
         balancee()
 
     elif choice ==2:
-        deposit()
+        balance = balance + deposit()
 
     elif choice ==3:
-        withdraw()
+        balance -= withdraw()
 
     elif choice==4:
         running = False
